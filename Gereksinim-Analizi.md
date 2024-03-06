@@ -16,4 +16,4 @@
 
 # Gereksinim Dağılımları
 1. Berkan Karayel Gereksinimleri
-1. Ömer Burak Kaya Gereksinimleri 
+1. [Ömer Burak Kaya Gereksinimleri](https://github.com/drtszprns/DENEME43/wiki/omer-Burak-Kaya-Gereksinimleri) 
