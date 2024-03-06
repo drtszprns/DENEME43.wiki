@@ -1,5 +1,5 @@
 # Gereksinimler 
-1. ayıt olma 
+1. Kayıt olma 
 1. Üye Girişi 
 1.  Şifre değiştir 
 1. Üyelik Sil 
@@ -13,3 +13,7 @@
 1. adimin -ürün ekleme 
 1. ödeme yöntemleri 
 1.  Geçmiş siparişlerim
+
+# Gereksinim Dağılımları
+Berkan Karayel Gereksinimleri
+Ömer Burak Kaya Gereksinimleri 
