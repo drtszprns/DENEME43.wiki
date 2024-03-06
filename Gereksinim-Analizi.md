@@ -15,6 +15,5 @@
 1.  Geçmiş siparişlerim
 
 # Gereksinim Dağılımları
-Berkan Karayel Gereksinimleri
-
-Ömer Burak Kaya Gereksinimleri 
+1. Berkan Karayel Gereksinimleri
+1. Ömer Burak Kaya Gereksinimleri 
