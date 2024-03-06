@@ -16,4 +16,5 @@
 
 # Gereksinim Dağılımları
 Berkan Karayel Gereksinimleri
+
 Ömer Burak Kaya Gereksinimleri 
