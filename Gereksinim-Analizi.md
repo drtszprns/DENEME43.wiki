@@ -1,3 +1,15 @@
-Berkan karayel Gereksinimleri 
-
-Ömer Burak Kaya Gereksinimleri 
+# Gereksinimler 
+1. ayıt olma 
+1. Üye Girişi 
+1.  Şifre değiştir 
+1. Üyelik Sil 
+1.  kullanıcı bilgileri görüntüleme 
+1.  kullanıcı bilgileri düzenleme
+1.  kullanıcı siparişleri 
+1.  Ürün arama 
+1. admin- ürün listeleme 
+1.  admin ürün düzenleme 
+1. admin -ürün silme 
+1. adimin -ürün ekleme 
+1. ödeme yöntemleri 
+1.  Geçmiş siparişlerim
