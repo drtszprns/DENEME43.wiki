@@ -10,7 +10,7 @@
 
 ####  Proje Ekibi : Berkan ,Burak 
 
-1. [Proje Planı](https://github.com/drtszprns/deneme2/wiki/Proje-Plan%C4%B1)
+1.[Proje Planı](https://github.com/drtszprns/DENEME43/wiki/Proje-Plan%C4%B1)
 1. Gereksinim Analizi 
 1. Durum Diyagramı 
 1. Durum Senaryoları
