@@ -1,19 +1,27 @@
 # Gereksinimler 
-1. Kayıt olma 
-1. Üye Girişi 
-1.  Şifre değiştir 
-1. Üyelik Sil 
-1.  kullanıcı bilgileri görüntüleme 
-1.  kullanıcı bilgileri düzenleme
-1.  kullanıcı siparişleri 
-1.  Ürün arama 
-1. admin- ürün listeleme 
-1.  admin ürün düzenleme 
-1. admin -ürün silme 
-1. adimin -ürün ekleme 
-1. ödeme yöntemleri 
-1.  Geçmiş siparişlerim
+1.  Kayıt olma [Berkan Karayel]
+1.  Üye Girişi [Berkan Karayel]
+1.  Şifre değiştir [Berkan Karayel]
+1.  Üyelik Sil [Berkan Karayel]
+1.  kullanıcı bilgileri görüntüleme [Berkan Karayel]
+1.  kullanıcı bilgileri düzenleme[Berkan Karayel]
+1.  kullanıcı siparişleri [Berkan Karayel]
+1.  Ürün arama [Ömer Burak Kaya]
+1.  admin- ürün listeleme [Ömer Burak Kaya]
+1.  admin ürün düzenleme [Ömer Burak Kaya]
+1.  admin -ürün silme [Ömer Burak Kaya]
+1.  adimin -ürün ekleme [Ömer Burak Kaya]
+1.  ödeme yöntemleri [Ömer Burak Kaya]
+1.  Geçmiş siparişlerim[Ömer Burak Kaya]
+1.  sepete ürün ekle[Melih Karagöllü]
+1.  sepetten ürün çıkar[Melih Karagöllü]
+1.  sepet güncelle[Melih Karagöllü]
+1.  yorum yap [Melih Karagöllü]
+1.  şifremi unuttum[Melih Karagöllü]
+1.  ürün detay[Melih Karagöllü]
+1.  kampanya[Melih Karagöllü]
 
 # Gereksinim Dağılımları
-1. [Berkan Karayel Gereksinim Analizi](https://github.com/drtszprns/DENEME43/blob/main/Wiki/BerkanKarayelGereksinimler.md)
-1. [Ömer Burak Kaya Gereksinimleri](https://github.com/drtszprns/DENEME43/wiki/omer-Burak-Kaya-Gereksinimleri) 
+1. Berkan Karayel'in Gereksinimleri 
+1. Ömer Burak Kaya ' nın Gereksinimleri
+1. Melih Karagöllü Gereksinimleri
