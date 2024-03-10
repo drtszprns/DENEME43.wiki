@@ -13,7 +13,7 @@
   Proje Ekibi : Berkan ,Burak 
 
  1. [Proje Planı ](https://github.com/drtszprns/DENEME43/blob/main/Wiki/ProjePlan%C4%B1.md)
-1.  [Gereksinim Analizi](https://github.com/drtszprns/DENEME43/blob/main/GereksinimAnalizi.md)
+1.  [Gereksinim Analizi](https://github.com/drtszprns/DENEME43/blob/main/Wiki/Gereksinimler.md)
 1.  Durum Diyagramı 
 1.  Durum Senaryoları
 1.  Veritabanı Diyagramı 
