@@ -22,6 +22,6 @@
 1.  kampanya[Melih Karagöllü]
 
 # Gereksinim Dağılımları
-1. Berkan Karayel'in Gereksinimleri 
-1. Ömer Burak Kaya ' nın Gereksinimleri
-1. Melih Karagöllü Gereksinimleri
+1. [Berkan Karayel Gereksinimleri](https://github.com/berkankarayel/PizzaLove/blob/main/wiki/berkankarayelgereksinim.md)
+1. [Omer Burak Kaya Gereksinim](https://github.com/berkankarayel/PizzaLove/blob/main/wiki/omerburakkayagerksinim.md)
+1.[Melih Karagollu Gereksinimleri](https://github.com/berkankarayel/PizzaLove/blob/main/wiki/melihkarag%C3%B6ll%C3%BCgereksinim.md)
